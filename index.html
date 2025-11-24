@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <script type="module" src="./script.js"></script>
+  <title>Frontend Mentor | Tip calculator app</title>
+</head>
+<body>
+  <header>
+    <a href="/" class="site-logo" aria-label="Startseite">
+      <img src="./images/logo.svg" alt="Logo der Seite">
+    </a>
+  </header>
+  <main>
+    <div class="main-card">
+      <div class="select-main">
+        <div class="amount">
+          <form action="">
+            <label for="amount-input" class="heading-sm">Bill</label>
+            <div class="input-wrapper">
+              <span class="currency">$</span>
+              <input
+                type="text"
+                class="heading-lg"
+                id="amount-input"
+                name="amount"
+                inputmode="decimal"
+                placeholder="142.55"
+                pattern="^[0-9]+([.,][0-9]{1,2})?$"
+              >
+            </div>
+          </form>
+        </div>
+        <div class="select-tip">
+          <P class="heading-sm">Select Tip %</P>
+          <div class="tip-options heading-lg">
+            <button type="button" data-tip="5">5%</button>
+            <button type="button" data-tip="10">10%</button>
+            <button type="button" data-tip="15">15%</button>
+            <button type="button" data-tip="25">25%</button>
+            <button type="button" data-tip="50">50%</button>
+
+            <input 
+              type="text"
+              class="custom-tip"
+              placeholder="Custom"
+              inputmode="decimal"
+            >
+          </div>
+        </div>
+        <div class="nop">
+          <p class="heading-sm">Number of People</p>
+          <div class="nop-input-wrapper">
+            <span class="people-icon"><img src="./images/icon-person.svg" alt="" aria-hidden="true"></span>
+            <input 
+              type="text"
+              class="nop-input heading-lg"
+              placeholder="5"
+              inputmode="decimal"
+            >
+          </div>
+        </div>
+      </div>
+      <div class="display">
+        <div class="results-panel">
+          <div class="tip-person">
+            <div class="tap"><p class="heading-sm tap__label">Tip Amount</p><p class="heading-xs tap__sub">/ person</p></div>
+            <h3 class="result-row__value heading-xl ">$4.27</h3>
+          </div>
+          <div class="total-person">
+            <div class="tp"><p class="heading-sm tap__label">Total</p><p class="heading-xs tap__sub">/ person</p></div>
+            <h3 class="result-row__value heading-xl ">$32.79</h3>
+          </div>
+        </div>
+        <button id="reset" class="heading-md">RESET</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+
+  </footer>
+</body>
+</html>
