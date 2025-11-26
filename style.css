@@ -420,7 +420,8 @@ header {
   align-self: end;
   display: flex;
   justify-content: center;
-  padding-block: 3.125rem 2.5625rem;
+  margin-bottom: clamp(2rem, 6.9dvh, 5.5rem);
+  padding: 0;
 }
 
 
