@@ -205,14 +205,15 @@ a {
 
 body {
   min-height: 100dvh;
-    background-color: var(--grey-200);
+  background-color: var(--grey-200);
 }
 
 header {
-    display: flex;
-    justify-content: center;
-    padding-block: 3.125rem 2.5625rem;
+  display: flex;
+  justify-content: center;
+  padding-block: 3.125rem 2.5625rem;
 }
+
 
 .main-card {
     background-color: var(--white);
@@ -303,7 +304,7 @@ input {
   margin-top: var(--space-32);
 }
 
-.nop > p.heading-sm {
+.nop > .errorDiv > p.heading-sm {
   color: var(--grey-500);
 }
 
@@ -371,6 +372,25 @@ input {
   color: var(--green-400);
 }
 
+
+
+/* Active*/
+.active {
+  background-color: var(--green-400) !important;
+  color: var(--black) !important;
+}
+
+
+/* Error Message NoP */
+.errorDiv {
+  display: flex;
+  justify-content: space-between;
+}
+
+#errorMessage {
+  color: red;
+}
+
 @media (min-width: 600px) {
   .main-card {
     max-width: calc(100% - 5rem);
@@ -385,18 +405,61 @@ input {
 }
 
 @media (min-width: 960px) {
-  .main-card {
+
+body {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr; 
+  grid-template-columns: 100%;
+  gap: 0;
+  min-height: 100dvh;
+  background-color: var(--grey-200);
+}
+
+header {
+  grid-row: 1;
+  align-self: end;
+  display: flex;
+  justify-content: center;
+  padding-block: 3.125rem 2.5625rem;
+}
+
+
+main {
+  grid-row: 2;
+  align-self: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-card {
     display: flex;
     gap: var(--space-48);
     max-width: 920px;
     padding: var(--space-32) 2.5rem;
   }
 
-  .display {
+.display {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-128);
     min-width: 49.17%;
+    padding: 37.5px 40px;
+    margin: 0;
   }
 
-  .select-main {
+.select-main {
     padding: 0;
+  }
+
+.results-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-24);
+    margin: 0;
+  }
+
+.results-panel h3 {
+    font-size: var(--font-size-display);
   }
 }
